@@ -1,0 +1,47 @@
+# Python cache / build files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment / virtualenv
+.env
+*.env
+.venv/
+venv/
+ENV/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# AWS / SageMaker specific
+*.sagemaker/
+.sagemaker/
+*.jsonlines
+*.jsonl
+
+# Local data (kept out of repo)
+data/
+data-capture/
+
+# Logs
+*.log
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Reference diagrams (if generated automatically)
+ref/*.png
+ref/*.svg
+ref/*.jpg
